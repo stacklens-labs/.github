@@ -31,7 +31,7 @@ sources and comes with a confidence score and the evidence behind it.
 
 | Project | What it does | |
 |---|---|---|
-| **[cli](https://github.com/stacklens-labs/stacklens-cli)** | Stacklens from your terminal and your AI agent: search, company stacks, exports, and one-command setup of the Stacklens MCP server for Claude Code, Codex, Cursor, VS Code, Windsurf and Gemini CLI | [![npm](https://img.shields.io/npm/v/@stacklens/cli?style=flat-square&color=2353FE)](https://www.npmjs.com/package/@stacklens/cli) |
+| **[stacklens-cli](https://github.com/stacklens-labs/stacklens-cli)** | Stacklens from your terminal and your AI agent: search, company stacks, exports, and one-command setup of the Stacklens MCP server for Claude Code, Codex, Cursor, VS Code, Windsurf and Gemini CLI | [![npm](https://img.shields.io/npm/v/@stacklens/cli?style=flat-square&color=2353FE)](https://www.npmjs.com/package/@stacklens/cli) |
 
 ## Get started
 
