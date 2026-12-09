@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://stacklens.ai">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stacklens-labs/cli/main/.github/assets/banner-dark.png?v=3">
-      <img alt="Stacklens: know what companies actually use" src="https://raw.githubusercontent.com/stacklens-labs/cli/main/.github/assets/banner-light.png?v=3" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stacklens-labs/stacklens-cli/main/.github/assets/stacklens-cli-banner-dark.png">
+      <img alt="Stacklens: know what companies actually use" src="https://raw.githubusercontent.com/stacklens-labs/stacklens-cli/main/.github/assets/stacklens-cli-banner-light.png" width="100%">
     </picture>
   </a>
 </p>
@@ -31,7 +31,7 @@ sources and comes with a confidence score and the evidence behind it.
 
 | Project | What it does | |
 |---|---|---|
-| **[cli](https://github.com/stacklens-labs/cli)** | Stacklens from your terminal and your AI agent: search, company stacks, exports, and one-command setup of the Stacklens MCP server for Claude Code, Codex, Cursor, VS Code, Windsurf and Gemini CLI | [![npm](https://img.shields.io/npm/v/@stacklens/cli?style=flat-square&color=2353FE)](https://www.npmjs.com/package/@stacklens/cli) |
+| **[cli](https://github.com/stacklens-labs/stacklens-cli)** | Stacklens from your terminal and your AI agent: search, company stacks, exports, and one-command setup of the Stacklens MCP server for Claude Code, Codex, Cursor, VS Code, Windsurf and Gemini CLI | [![npm](https://img.shields.io/npm/v/@stacklens/cli?style=flat-square&color=2353FE)](https://www.npmjs.com/package/@stacklens/cli) |
 
 ## Get started
 
